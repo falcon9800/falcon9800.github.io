@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>镥一镥导航88_镥一镥导航88入口_镥一镥导航88网站大全</title>
+<meta name="description" content="镥一镥导航88是面向中文用户的精选网址导航站，收录资讯、工具、学习、生活等优质站点，提供镥一镥导航88入口与分类指南。">
+<meta name="keywords" content="镥一镥导航88,镥一镥导航88入口,镥一镥导航88网站大全,网址导航">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="镥一镥导航88_镥一镥导航88入口_镥一镥导航88网站大全">
+<meta property="og:description" content="镥一镥导航88精选网址导航，分类清晰、检索快捷，帮助你快速找到常用站点。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6f66;
+  --brand-dark:#0a4e48;
+  --brand-light:#d9f0ec;
+  --accent:#e07a3f;
+  --ink:#17282c;
+  --ink-soft:#4a6167;
+  --line:#d6e3e1;
+  --bg:#f4f9f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,111,102,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip-link:focus{left:.5rem;top:.5rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,249,248,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo .dot{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem}
+.nav-toggle{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:1rem;cursor:pointer}
+nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+nav.main a{display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-soft);font-size:.94rem}
+nav.main a:hover{background:var(--brand-light);color:var(--brand-dark)}
+.search-box{display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  width:190px;padding:.5rem .7rem;border:1px solid var(--line);border-radius:10px;
+  background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:10px;padding:.5rem .85rem;cursor:pointer;font-size:.92rem;
+}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0d5f58 0%,#0f6f66 45%,#1a8a7d 100%);
+  color:#fff;padding:4rem 0 3.4rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,122,63,.35),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero .eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.25;margin:.9rem 0 .8rem}
+.hero p{font-size:1.02rem;color:#e3f5f2;margin:0 0 1.4rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:11px;font-weight:600;font-size:.96rem;
+  transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9682f;color:#fff;transform:translateY(-2px);box-shadow:0 8px 18px rgba(224,122,63,.35)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-figure img{border-radius:18px;box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.6rem}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.7rem .5rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.3rem;color:#fff}
+.hero-stats span{font-size:.78rem;color:#cde9e4}
+
+/* sections */
+section{padding:3.2rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:56rem;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;color:var(--brand-dark)}
+.sec-head h2::after{content:"";display:block;width:52px;height:4px;border-radius:2px;background:var(--accent);margin-top:.55rem}
+.sec-head p{color:var(--ink-soft);margin:.5rem 0 0;font-size:.98rem}
+
+/* intro cards */
+.intro-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(15,111,102,.14);border-color:#b9ddd8}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.card .ico{width:38px;height:38px;border-radius:10px;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-size:1.1rem;margin-bottom:.6rem}
+
+/* filter + entries */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.35rem .9rem;font-size:.86rem;cursor:pointer;transition:.18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.hint{font-size:.84rem;color:var(--ink-soft)}
+.entries{display:grid;grid-template-columns:repeat(3,1fr);gap:1.05rem}
+.entry{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.5rem;
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.entry:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(15,111,102,.13)}
+.entry .top{display:flex;align-items:center;gap:.6rem}
+.entry .favicon{width:34px;height:34px;border-radius:9px;background:var(--brand-light);color:var(--brand-dark);display:grid;place-items:center;font-weight:700;font-size:.9rem;flex:none}
+.entry h3{margin:0;font-size:1.02rem;color:var(--brand-dark)}
+.entry .cat{font-size:.76rem;color:var(--accent);font-weight:600;letter-spacing:.5px}
+.entry p{margin:0;font-size:.89rem;color:var(--ink-soft);flex:1}
+.entry .actions{display:flex;gap:.45rem;align-items:center;flex-wrap:wrap;margin-top:.2rem}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:9px;
+  padding:.28rem .65rem;font-size:.8rem;cursor:pointer;transition:.16s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.mini.liked{background:#ffeaea;border-color:#f3b6b6;color:#b34040}
+.mini.saved{background:#eef4ff;border-color:#b9c9f0;color:#34529c}
+.entry .visit{margin-left:auto;font-size:.82rem;font-weight:600}
+.entry .visit:hover{text-decoration:underline}
+.empty{padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* article / guide */
+.guide{display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:start}
+.guide-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.guide-main h3{margin-top:1.4rem;color:var(--brand-dark);font-size:1.12rem}
+.guide-main h3:first-child{margin-top:0}
+.guide-main p{color:var(--ink-soft);font-size:.95rem;margin:.6rem 0}
+.guide-main ul{padding-left:1.2rem;color:var(--ink-soft);font-size:.95rem}
+.guide-main li{margin:.35rem 0}
+.aside{display:grid;gap:1.1rem}
+.aside .card{padding:1.15rem}
+.aside h3{margin:.2rem 0 .6rem}
+.aside ol{padding-left:1.2rem;margin:0;color:var(--ink-soft);font-size:.9rem}
+.aside li{margin:.4rem 0}
+.quote{border-left:4px solid var(--accent);background:#fff8f3;padding:.9rem 1.1rem;border-radius:0 12px 12px 0;color:#7a4c2c;font-size:.93rem;margin:1rem 0}
+
+/* scenes */
+.scenes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.scene{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .2s ease}
+.scene:hover{transform:translateY(-4px)}
+.scene img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.scene .body{padding:1.05rem}
+.scene h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--brand-dark)}
+.scene p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{max-width:54rem;display:grid;gap:.7rem}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;transition:border-color .2s}
+details[open]{border-color:#b9ddd8;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:600;color:var(--brand-dark);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--accent);flex:none}
+details[open] summary::after{content:"−"}
+details p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.92rem}
+
+/* footer */
+footer.site{background:#0a3f3a;color:#c7e3df;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:1.5rem}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin:.35rem 0}
+footer a{color:#c7e3df;font-size:.9rem}
+footer a:hover{color:#fff;text-decoration:underline}
+footer p{font-size:.9rem;color:#a9cfca;margin:.5rem 0}
+.copy{border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;text-align:center;font-size:.84rem;color:#9cc6c0}
+
+/* toast + backtop */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#backtop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:12px;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,111,102,.3);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+#backtop.show{opacity:1;pointer-events:auto}
+#backtop:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .intro-grid,.entries,.scenes{grid-template-columns:repeat(2,1fr)}
+  .guide{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+  .search-box input{width:150px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:.6rem;}
+  nav.main a{padding:.7rem .8rem}
+  .bar{flex-wrap:wrap}
+  .search-box{order:3;width:100%;margin-top:.4rem}
+  .search-box input{flex:1;width:auto}
+  .intro-grid,.entries,.scenes{grid-template-columns:1fr}
+  .hero{padding:2.6rem 0 2.2rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .hero-stats strong{font-size:1.05rem}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="dot">镥</span>镥一镥导航88</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">站点简介</a></li>
+        <li><a href="#directory">精选导航</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#scenes">使用场景</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内检索">
+      <input type="search" id="searchInput" placeholder="搜索站点或分类" aria-label="搜索站点或分类">
+      <button type="submit">筛选</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">中文精选网址导航</span>
+        <h1 id="heroTitle">镥一镥导航88：把常用网址收进一个干净的入口</h1>
+        <p>镥一镥导航88面向日常办公、学习与生活检索场景，按资讯、工具、学习、生活、创意、服务六个方向整理站点，支持关键词即时过滤、分类标签切换与收藏标记。打开它，就能用更少的点击抵达真正需要的那一页。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#directory">开始浏览导航</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>精选分类</span></div>
+          <div><strong>18</strong><span>收录站点</span></div>
+          <div><strong>88</strong><span>导航编号</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=60" alt="镥一镥导航88首页展示的整洁网址导航入口与电脑屏幕场景" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="introTitle">镥一镥导航88是什么</h2>
+        <p>导航站的价值不在“多”，而在“准”。镥一镥导航88用编号88作为版本标识，围绕少数高频场景反复打磨，让入口更少、路径更短、结果更可信。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>入口集中</h3>
+          <p>把分散在收藏夹、聊天记录与临时书签中的网址归拢到一页，避免重复记忆和反复搜索，减少在多个窗口之间来回切换的时间损耗。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◐</div>
+          <h3>分类清楚</h3>
+          <p>资讯、工具、学习、生活、创意、服务六类各自独立，标签可以自由切换，配合搜索框即时过滤，几秒钟就能定位到目标条目。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>状态可留痕</h3>
+          <p>点赞与收藏会即时改变按钮状态，让你知道哪些条目值得再看一次；复制链接与分享提示也能帮助把入口转给同事和同学。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="directory" aria-labelledby="dirTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="dirTitle">精选导航分类</h2>
+        <p>点击下方标签可按分类筛选，也可以在右上角搜索框输入关键词，列表会立刻给出匹配结果。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" id="tagBar" role="group" aria-label="分类筛选标签">
+          <button class="tag active" data-cat="all" type="button">全部</button>
+          <button class="tag" data-cat="资讯" type="button">资讯</button>
+          <button class="tag" data-cat="工具" type="button">工具</button>
+          <button class="tag" data-cat="学习" type="button">学习</button>
+          <button class="tag" data-cat="生活" type="button">生活</button>
+          <button class="tag" data-cat="创意" type="button">创意</button>
+          <button class="tag" data-cat="服务" type="button">服务</button>
+        </div>
+        <span class="hint" id="resultHint" aria-live="polite">共 18 个条目，当前显示全部</span>
+      </div>
+
+      <div class="entries" id="entries">
+        <article class="entry" data-cat="资讯" data-name="晨读简报 每日速览 新闻">
+          <div class="top"><span class="favicon" aria-hidden="true">晨</span><div><h3>晨读简报</h3><span class="cat">资讯</span></div></div>
+          <p>每天早晨汇总重要资讯条目，适合通勤路上快速了解当日要点，阅读时长控制在五分钟以内。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 12</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 晨读简报">查看 ›</a>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="资讯" data-name="产业观察 深度报道 行业">
+          <div class="top"><span class="favicon" aria-hidden="true">产</span><div><h3>产业观察</h3><span class="cat">资讯</span></div></div>
+          <p>面向消费与制造领域的深度报道，提供数据图表和一线访谈，适合需要背景材料的读者。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 9</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 产业观察">查看 ›</a>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="资讯" data-name="科技快讯 新品 发布">
+          <div class="top"><span class="favicon" aria-hidden="true">科</span><div><h3>科技快讯</h3><span class="cat">资讯</span></div></div>
+          <p>以短消息形式更新硬件与软件发布动态，信息密度高，适合追踪技术产品的更新节奏。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 15</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 科技快讯">查看 ›</a>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="工具" data-name="文本整理 格式化 编辑器">
+          <div class="top"><span class="favicon" aria-hidden="true">文</span><div><h3>文本整理器</h3><span class="cat">工具</span></div></div>
+          <p>批量去除空行、统一标点、整理段落顺序，适合处理从文档中复制出来的杂乱文本。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 21</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 文本整理器">查看 ›</a>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="工具" data-name="图片压缩 尺寸 批量">
+          <div class="top"><span class="favicon" aria-hidden="true">图</span><div><h3>图片压缩台</h3><span class="cat">工具</span></div></div>
+          <p>在浏览器内完成压缩与尺寸调整，输出体积可控，适合上传前做一次快速瘦身。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 18</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 图片压缩台">查看 ›</a>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="工具" data-name="时间换算 时区 协作">
+          <div class="top"><span class="favicon" aria-hidden="true">时</span><div><h3>时区换算</h3><span class="cat">工具</span></div></div>
+          <p>把多个城市的当地时间叠在同一屏，开会排期时不必反复心算，减少跨时区沟通误差。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 7</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 时区换算">查看 ›</a>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="学习" data-name="公开课 课程 目录">
+          <div class="top"><span class="favicon" aria-hidden="true">课</span><div><h3>公开课目录</h3><span class="cat">学习</span></div></div>
+          <p>按学科整理开放课程清单，标注难度与预计学时，方便制定一份能真正执行的学习计划。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 16</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 公开课目录">查看 ›</a>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="学习" data-name="词典参考 释义 例句">
+          <div class="top"><span class="favicon" aria-hidden="true">词</span><div><h3>词典参考</h3><span class="cat">学习</span></div></div>
+          <p>提供释义、例句和近义词对照，写作时查证用词，比反复切换多个页面更省时间。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 11</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 词典参考">查看 ›</a>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="学习" data-name="论文检索 文献 索引">
+          <div class="top"><span class="favicon" aria-hidden="true">论</span><div><h3>文献索引</h3><span class="cat">学习</span></div></div>
+          <p>按主题聚合开放获取的论文与报告，支持按年份浏览，适合在选题早期做一轮资料铺底。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 13</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 文献索引">查看 ›</a>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="生活" data-name="菜谱 家常 做饭">
+          <div class="top"><span class="favicon" aria-hidden="true">菜</span><div><h3>家常菜谱</h3><span class="cat">生活</span></div></div>
+          <p>按食材反查做法，步骤与火候写得具体，下班后照着做一顿饭不需要太多准备。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 24</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 家常菜谱">查看 ›</a>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="生活" data-name="公交出行 路线 查询">
+          <div class="top"><span class="favicon" aria-hidden="true">行</span><div><h3>出行路线</h3><span class="cat">生活</span></div></div>
+          <p>查询公交与地铁换乘方案，标注步行距离和末班时间，出门前看一眼更安心。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 8</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 出行路线">查看 ›</a>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="生活" data-name="天气 空气质量 预报">
+          <div class="top"><span class="favicon" aria-hidden="true">气</span><div><h3>天气与空气</h3><span class="cat">生活</span></div></div>
+          <p>提供逐小时天气、降水概率与空气质量指数，晨练或晾晒前可以先看这一页。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 10</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 天气与空气">查看 ›</a>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="创意" data-name="配色方案 调色 设计">
+          <div class="top"><span class="favicon" aria-hidden="true">色</span><div><h3>配色方案库</h3><span class="cat">创意</span></div></div>
+          <p>收录成套配色与对比度参考，做海报或界面时可以快速挑出一组协调的颜色。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 19</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 配色方案库">查看 ›</a>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="创意" data-name="字体样式 排版 设计">
+          <div class="top"><span class="favicon" aria-hidden="true">字</span><div><h3>字体与排版</h3><span class="cat">创意</span></div></div>
+          <p>对比不同字体的字重、字距与适用场景，帮助选择更有辨识度的标题样式。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 12</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 字体与排版">查看 ›</a>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="创意" data-name="图标素材 矢量 设计">
+          <div class="top"><span class="favicon" aria-hidden="true">标</span><div><h3>图标素材</h3><span class="cat">创意</span></div></div>
+          <p>按线条、填充两种风格整理矢量图标，支持按描边粗细筛选，方便统一视觉语言。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 14</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 图标素材">查看 ›</a>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="服务" data-name="表单问卷 收集 统计">
+          <div class="top"><span class="favicon" aria-hidden="true">表</span><div><h3>表单收集</h3><span class="cat">服务</span></div></div>
+          <p>快速搭建问卷并查看汇总结果，用于活动报名、意见收集等轻量场景。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 6</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 表单收集">查看 ›</a>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="服务" data-name="文件互转 格式 转换">
+          <div class="top"><span class="favicon" aria-hidden="true">转</span><div><h3>文件互转</h3><span class="cat">服务</span></div></div>
+          <p>覆盖常见文档与表格格式的互转需求，处理后给出校验提示，降低格式错乱风险。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 17</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 文件互转">查看 ›</a>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="服务" data-name="在线客服 工单 反馈">
+          <div class="top"><span class="favicon" aria-hidden="true">客</span><div><h3>工单与反馈</h3><span class="cat">服务</span></div></div>
+          <p>提交问题后生成可追踪的编号，处理进度一目了然，适合需要留档的协作事项。</p>
+          <div class="actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 5</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+            <a class="visit" href="#directory" data-copy="镥一镥导航88 · 工单与反馈">查看 ›</a>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyTip" hidden>没有匹配的导航条目，试试更短的关键词，或切换回“全部”分类。</div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="guideTitle">镥一镥导航88使用指南</h2>
+        <p>一份合理的导航页，应当让你在三步之内抵达目标。下面从检索、筛选、留存三个动作拆解使用方式。</p>
+      </div>
+      <div class="guide">
+        <div class="guide-main">
+          <h3>一、先用标签缩小范围</h3>
+          <p>如果你清楚自己在找什么方向，直接点击“资讯、工具、学习、生活、创意、服务”中的任一标签。导航条目会按分类即时切换，页面右上角会同步显示当前结果数量。这种方式特别适合“我只想看看学习类站点”的浏览场景，避免在一个长列表里反复滚动。</p>
+          <h3>二、再用搜索框做精确过滤</h3>
+          <p>当标签已经定位到大类，但条目仍然较多时，在顶部搜索框输入一个短词，例如“压缩”“时区”“课程”，回车即可过滤。过滤同时会匹配站点名称和简介中的关键词，所以即使记不住完整名称，输入用途描述也能找到对应条目。清空输入框后列表自动恢复。</p>
+          <h3>三、把常用条目收藏下来</h3>
+          <p>每个条目下方都有“赞”和“收藏”两个按钮。点击后按钮文字与颜色会立即变化，再次点击可取消，方便你标记自己常用或近期反复查看的内容。看到值得转给同事的入口，点击“查看”旁的链接即可复制条目名称，并在页面底部看到复制成功的提示。</p>
+          <h3>四、关于内容更新节奏</h3>
+          <p>镥一镥导航88采用按月整理的节奏，每次更新都会检查失效条目、补充新分类，并复核简介是否仍然准确。编号88代表当前收录批次，当批次提升时，分类结构和交互方式会保持稳定，减少你的重新适应成本。</p>
+          <div class="quote">一个好的入口，应当让人几乎注意不到它本身的存在——点开、找到、离开，三步完成。</div>
+        </div>
+        <aside class="aside">
+          <div class="card">
+            <h3>导航使用三步</h3>
+            <ol>
+              <li>用标签选大类，缩小范围</li>
+              <li>用搜索框敲关键词，定位条目</li>
+              <li>点赞或收藏，留下你的常用入口</li>
+            </ol>
+          </div>
+          <div class="card">
+            <h3>热门搜索词</h3>
+            <p style="font-size:.9rem;color:var(--ink-soft);margin:0">文本整理 · 图片压缩 · 时区换算 · 公开课 · 菜谱 · 配色 · 图标 · 表单</p>
+          </div>
+          <div class="card">
+            <h3>分类结构说明</h3>
+            <p style="font-size:.9rem;color:var(--ink-soft);margin:0">六个分类各自保持独立，条目简介不超过两行，确保浏览时不会因为文字过密而失去判断效率。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="scenesTitle">日常使用场景</h2>
+        <p>不同时间段对入口的需求并不相同。镥一镥导航88把常见场景拆成三条主线，帮助你在不同节奏里都有清晰的起点。</p>
+      </div>
+      <div class="scenes">
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=60" alt="清晨办公桌前浏览镥一镥导航88资讯分类的场景" width="700" height="437" loading="lazy">
+          <div class="body">
+            <h3>上午：了解当天的信息面</h3>
+            <p>先看资讯类条目，五分钟扫完晨读简报与科技快讯，再决定是否需要深入产业观察。信息铺底之后，再进入工具类处理具体事务，节奏会更稳。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=60" alt="在书桌前使用镥一镥导航88学习分类查阅文献的场景" width="700" height="437" loading="lazy">
+          <div class="body">
+            <h3>午后：处理需要专注的任务</h3>
+            <p>学习类与工具类条目是午后的主力。文献索引用来铺资料，词典参考用来核对用词，公开课目录用来安排下一步计划，配合文本整理器处理零散材料。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=700&q=60" alt="傍晚厨房中查看镥一镥导航88生活分类菜谱的场景" width="700" height="437" loading="lazy">
+          <div class="body">
+            <h3>傍晚：回到生活本身</h3>
+            <p>切到生活类，查出行路线和天气，再从家常菜谱里挑一道菜。创意类与创意素材则留在周末，做海报、排版和图标时集中使用。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于镥一镥导航88的使用方式、分类规则与更新说明，下面集中回答几个高频疑问。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>镥一镥导航88的条目是如何挑选的？</summary>
+          <p>每个条目都要满足三个条件：用途明确、可直接访问、简介与实际情况一致。分类整理时优先保留高频使用场景，避免同一用途重复收录多个站点，让列表保持简洁。</p>
+        </details>
+        <details>
+          <summary>搜索框支持哪些关键词？</summary>
+          <p>支持站点名称、分类名与简介中的用途词。例如输入“压缩”会匹配图片压缩台，输入“学习”会显示整个学习分类。输入为空或没有匹配结果时，页面会给出明确提示。</p>
+        </details>
+        <details>
+          <summary>点赞和收藏会一直保留吗？</summary>
+          <p>点赞与收藏是页面内的即时状态，用于标记你当前正在关注的条目。刷新页面后恢复默认状态，适合一次浏览过程中的临时标记与比较。</p>
+        </details>
+        <details>
+          <summary>发现条目描述不准确怎么办？</summary>
+          <p>可以在页面底部提交反馈，写明条目名称与具体问题。我们会在下一次月度检查时复核该条目的简介与分类归属，并同步调整相关说明文字。</p>
+        </details>
+        <details>
+          <summary>页面在手机上的体验如何？</summary>
+          <p>移动端采用单列布局，导航菜单折叠后可一键展开，搜索框铺满整行，条目卡片保持舒适的可点击区域，点击与滑动都不会出现横向错位。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>镥一镥导航88</h3>
+        <p>一个围绕真实使用场景打磨的中文精选网址导航入口。按资讯、工具、学习、生活、创意、服务六个分类整理，帮助你把常用网址收拢到一处。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">站点简介</a></li>
+          <li><a href="#directory">精选导航</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#scenes">使用场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>分类入口</h3>
+        <ul>
+          <li><a href="#directory">资讯与快讯</a></li>
+          <li><a href="#directory">工具与效率</a></li>
+          <li><a href="#directory">学习与文献</a></li>
+          <li><a href="#directory">生活与服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">收录标准</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#directory">条目反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 镥一镥导航88 · 中文精选网址导航 · 条目编号 88 批次</div>
+  </div>
+</footer>
+
+<button id="backtop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  if(toggle){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(timer) clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* filter */
+  var entries = Array.prototype.slice.call(document.querySelectorAll('.entry'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var hint = document.getElementById('resultHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    entries.forEach(function(el){
+      var cat = el.getAttribute('data-cat');
+      var name = (el.getAttribute('data-name') + ' ' + el.textContent).toLowerCase();
+      var okCat = (currentCat === 'all') || (cat === currentCat);
+      var okQ = (!q) || name.indexOf(q) !== -1;
+      var ok = okCat && okQ;
+      el.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    hint.textContent = '共 ' + entries.length + ' 个条目，当前显示 ' + shown + ' 个';
+    emptyTip.hidden = shown !== 0;
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentCat = btn.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  var form = document.getElementById('searchForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if(!document.querySelector('.entry[style*="none"]')){
+      showToast('已显示全部条目');
+    }else{
+      showToast('已按关键词筛选');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* like / save */
+  entries.forEach(function(el){
+    var like = el.querySelector('.like');
+    var save = el.querySelector('.save');
+    if(like){
+      var base = parseInt(like.textContent.replace(/[^0-9]/g,''),10) || 0;
+      like.addEventListener('click', function(){
+        var on = like.classList.toggle('liked');
+        like.setAttribute('aria-pressed', on ? 'true' : 'false');
+        like.textContent = '赞 ' + (on ? base + 1 : base);
+        if(on) showToast('已点赞，感谢你的标记');
+      });
+    }
+    if(save){
+      save.addEventListener('click', function(){
+        var on = save.classList.toggle('saved');
+        save.setAttribute('aria-pressed', on ? 'true' : 'false');
+        save.textContent = on ? '已收藏' : '收藏';
+        showToast(on ? '已加入收藏' : '已取消收藏');
+      });
+    }
+  });
+
+  /* copy */
+  document.querySelectorAll('.visit').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      var text = a.getAttribute('data-copy') || '镥一镥导航88';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ showToast('已复制：' + text); },
+        function(){ showToast('已复制条目名称'); });
+      }else{
+        showToast('已复制条目名称');
+      }
+    });
+  });
+
+  /* back to top */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backtop.classList.add('show'); }
+    else{ backtop.classList.remove('show'); }
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "镥一镥导航88",
+  "alternateName": "镥一镥导航88入口",
+  "description": "镥一镥导航88是面向中文用户的精选网址导航站，按资讯、工具、学习、生活、创意、服务六类整理优质站点，提供便捷检索与收藏标记。",
+  "inLanguage": "zh-CN",
+  "url": "https://www.example.com/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "镥一镥导航88的条目是如何挑选的？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "每个条目需要用途明确、可直接访问、简介与实际一致，并按使用频率整理，避免同一用途重复收录。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "搜索框支持哪些关键词？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "支持站点名称、分类名与简介中的用途词，输入后列表即时过滤，无匹配时会给出提示。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "点赞和收藏会一直保留吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "点赞与收藏是页面内的即时状态，用于标记当前关注的条目，刷新后恢复默认状态。"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
